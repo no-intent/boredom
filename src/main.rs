@@ -1,5 +1,24 @@
 fn main() {
     //nothing useful
+    kill();
+    revive();
+}
+fn kill() {
     let what = "Evidence";
-    println!("Concrete {what}");
+
+    if what == "Evidence" {
+        println!("Concrete {what}");
+    } else if what != "Evidence" {
+        println!("Proof of {what}");
+    }else {
+        println!("scapegoat");
+    }
+}
+
+fn revive() {
+    if kill() == kill() {
+        println!("Cage");
+        
+    }
+    
 }
