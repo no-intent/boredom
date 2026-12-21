@@ -1,25 +1,23 @@
 //let mut time = 0; has to come above the while loop so time actually exists before while checks it
 fn main() {
-    //nothing useful
-    kill();
-    revive();
-}
-fn kill() {
-    let what = "Evidence";
+    let mut time = 0;
 
-    if what == "Evidence" {
-        println!("Concrete {what}");
-    } else if what != "Evidence" {
-        println!("Proof of {what}");
-    }else {
-        println!("scapegoat");
+    while time < 10 {
+        bargain();
+        time += 1;
+    }
+
+    println!("What is this, Illusion?");
+    println!("No,This is time endless Looped time");
+
+    while time < 100 {
+        bargain();
+        time += 1;
     }
 }
 
-fn revive() {
-    if kill() == kill() {
-        println!("Cage");
-        
-    }
-    
+fn bargain() {
+    println!("Dormammu i've come to bargain");
+    println!("You've come to die,your world is now my world like all worlds");
 }
+
